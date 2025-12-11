@@ -1,0 +1,60 @@
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.deps.json
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.dll
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.pdb
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.AssemblyReference.cache
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfoInputs.cache
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfo.cs
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.CoreCompileInputs.cache
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_P.A77CFE0D.Up2Date
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\refint\XZL4RV_PhishingDetector.Data.dll
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\david\source\repos\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\ref\XZL4RV_PhishingDetector.Data.dll
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.deps.json
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.dll
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.pdb
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.AssemblyReference.cache
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfoInputs.cache
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfo.cs
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.CoreCompileInputs.cache
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_P.A77CFE0D.Up2Date
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\refint\XZL4RV_PhishingDetector.Data.dll
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\BALÁZS\OneDrive\Asztali gép\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\ref\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.deps.json
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.dll
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.pdb
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.AssemblyReference.cache
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfoInputs.cache
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfo.cs
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.CoreCompileInputs.cache
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_P.A77CFE0D.Up2Date
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\refint\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\tthba\Desktop\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\ref\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.deps.json
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.dll
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\bin\Debug\net8.0\XZL4RV_PhishingDetector.Model.pdb
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.AssemblyReference.cache
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfoInputs.cache
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.AssemblyInfo.cs
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.csproj.CoreCompileInputs.cache
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_P.A77CFE0D.Up2Date
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\refint\XZL4RV_PhishingDetector.Data.dll
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\XZL4RV_PhishingDetector.Data.pdb
+C:\Users\tthba\Desktop\PhishingDetector_Féléves\XZL4RV_PhishingDetector\XZL4RV_PhishingDetector.Data\obj\Debug\net8.0\ref\XZL4RV_PhishingDetector.Data.dll

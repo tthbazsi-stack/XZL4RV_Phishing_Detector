@@ -1,0 +1,358 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\XZL4RV_PhishingDetector.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\XZL4RV_PhishingDetector.Data.csproj",
+        "projectName": "XZL4RV_PhishingDetector.Data",
+        "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\XZL4RV_PhishingDetector.Data.csproj",
+        "packagesPath": "C:\\Users\\BALÁZS\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BALÁZS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj",
+        "projectName": "XZL4RV_PhishingDetector.Logic",
+        "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj",
+        "packagesPath": "C:\\Users\\BALÁZS\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BALÁZS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj"
+              },
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\XZL4RV_PhishingDetector.Repository.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\XZL4RV_PhishingDetector.Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj",
+        "projectName": "XZL4RV_PhishingDetector.Model",
+        "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj",
+        "packagesPath": "C:\\Users\\BALÁZS\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BALÁZS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\XZL4RV_PhishingDetector.Repository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\XZL4RV_PhishingDetector.Repository.csproj",
+        "projectName": "XZL4RV_PhishingDetector.Repository",
+        "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\XZL4RV_PhishingDetector.Repository.csproj",
+        "packagesPath": "C:\\Users\\BALÁZS\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Repository\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BALÁZS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\XZL4RV_PhishingDetector.Data.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Data\\XZL4RV_PhishingDetector.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj",
+        "projectName": "XZL4RV_PhishingDetector.View",
+        "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj",
+        "packagesPath": "C:\\Users\\BALÁZS\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\BALÁZS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj"
+              },
+              "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj": {
+                "projectPath": "C:\\Users\\BALÁZS\\OneDrive\\Asztali gép\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

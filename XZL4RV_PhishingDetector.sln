@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XZL4RV_PhishingDetector.Logic", "XZL4RV_PhishingDetector.Logic\XZL4RV_PhishingDetector.Logic.csproj", "{CAE707C6-90FE-4806-A7F2-8586142B7C65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XZL4RV_PhishingDetector.Repository", "XZL4RV_PhishingDetector.Repository\XZL4RV_PhishingDetector.Repository.csproj", "{94E1C876-3A7F-4561-883B-DFEDE00DCCBD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XZL4RV_PhishingDetector.Model", "XZL4RV_PhishingDetector.Model\XZL4RV_PhishingDetector.Model.csproj", "{1A183748-EA46-4704-BAE9-C8361D2F1C08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XZL4RV_PhishingDetector.Data", "XZL4RV_PhishingDetector.Data\XZL4RV_PhishingDetector.Data.csproj", "{EA8F2A5C-D1F4-475A-A7C9-B9138B711813}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XZL4RV_PhishingDetector.View", "XZL4RV_PhishingDetector.View\XZL4RV_PhishingDetector.View.csproj", "{ACD9B512-B0A6-4065-8923-F0513D35A0A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAE707C6-90FE-4806-A7F2-8586142B7C65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAE707C6-90FE-4806-A7F2-8586142B7C65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAE707C6-90FE-4806-A7F2-8586142B7C65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAE707C6-90FE-4806-A7F2-8586142B7C65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94E1C876-3A7F-4561-883B-DFEDE00DCCBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94E1C876-3A7F-4561-883B-DFEDE00DCCBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94E1C876-3A7F-4561-883B-DFEDE00DCCBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94E1C876-3A7F-4561-883B-DFEDE00DCCBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A183748-EA46-4704-BAE9-C8361D2F1C08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A183748-EA46-4704-BAE9-C8361D2F1C08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A183748-EA46-4704-BAE9-C8361D2F1C08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A183748-EA46-4704-BAE9-C8361D2F1C08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA8F2A5C-D1F4-475A-A7C9-B9138B711813}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA8F2A5C-D1F4-475A-A7C9-B9138B711813}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA8F2A5C-D1F4-475A-A7C9-B9138B711813}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA8F2A5C-D1F4-475A-A7C9-B9138B711813}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACD9B512-B0A6-4065-8923-F0513D35A0A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACD9B512-B0A6-4065-8923-F0513D35A0A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACD9B512-B0A6-4065-8923-F0513D35A0A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACD9B512-B0A6-4065-8923-F0513D35A0A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00FB8D18-1BFB-4AF1-B69A-163076C6D7B1}
+	EndGlobalSection
+EndGlobal

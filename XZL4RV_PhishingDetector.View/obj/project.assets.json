@@ -1,0 +1,164 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "XZL4RV_PhishingDetector.Data/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "XZL4RV_PhishingDetector.Model": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Data.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Data.dll": {}
+        }
+      },
+      "XZL4RV_PhishingDetector.Logic/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "XZL4RV_PhishingDetector.Model": "1.0.0",
+          "XZL4RV_PhishingDetector.Repository": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Logic.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Logic.dll": {}
+        }
+      },
+      "XZL4RV_PhishingDetector.Model/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Model.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Model.dll": {}
+        }
+      },
+      "XZL4RV_PhishingDetector.Repository/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "XZL4RV_PhishingDetector.Data": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Repository.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/XZL4RV_PhishingDetector.Repository.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "XZL4RV_PhishingDetector.Data/1.0.0": {
+      "type": "project",
+      "path": "../XZL4RV_PhishingDetector.Data/XZL4RV_PhishingDetector.Data.csproj",
+      "msbuildProject": "../XZL4RV_PhishingDetector.Data/XZL4RV_PhishingDetector.Data.csproj"
+    },
+    "XZL4RV_PhishingDetector.Logic/1.0.0": {
+      "type": "project",
+      "path": "../XZL4RV_PhishingDetector.Logic/XZL4RV_PhishingDetector.Logic.csproj",
+      "msbuildProject": "../XZL4RV_PhishingDetector.Logic/XZL4RV_PhishingDetector.Logic.csproj"
+    },
+    "XZL4RV_PhishingDetector.Model/1.0.0": {
+      "type": "project",
+      "path": "../XZL4RV_PhishingDetector.Model/XZL4RV_PhishingDetector.Model.csproj",
+      "msbuildProject": "../XZL4RV_PhishingDetector.Model/XZL4RV_PhishingDetector.Model.csproj"
+    },
+    "XZL4RV_PhishingDetector.Repository/1.0.0": {
+      "type": "project",
+      "path": "../XZL4RV_PhishingDetector.Repository/XZL4RV_PhishingDetector.Repository.csproj",
+      "msbuildProject": "../XZL4RV_PhishingDetector.Repository/XZL4RV_PhishingDetector.Repository.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "XZL4RV_PhishingDetector.Logic >= 1.0.0",
+      "XZL4RV_PhishingDetector.Model >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\tthba\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj",
+      "projectName": "XZL4RV_PhishingDetector.View",
+      "projectPath": "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj",
+      "packagesPath": "C:\\Users\\tthba\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\tthba\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj": {
+              "projectPath": "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj"
+            },
+            "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj": {
+              "projectPath": "C:\\Users\\tthba\\Desktop\\PhishingDetector_Féléves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WPF": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

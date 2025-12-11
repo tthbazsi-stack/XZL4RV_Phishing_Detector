@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.logic\\classes\\csvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|solutionrelative:xzl4rv_phishingdetector.logic\\classes\\csvservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.logic\\classes\\featureextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|solutionrelative:xzl4rv_phishingdetector.logic\\classes\\featureextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.logic\\classes\\ruleengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAE707C6-90FE-4806-A7F2-8586142B7C65}|XZL4RV_PhishingDetector.Logic\\XZL4RV_PhishingDetector.Logic.csproj|solutionrelative:xzl4rv_phishingdetector.logic\\classes\\ruleengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A183748-EA46-4704-BAE9-C8361D2F1C08}|XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.model\\urlfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A183748-EA46-4704-BAE9-C8361D2F1C08}|XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj|solutionrelative:xzl4rv_phishingdetector.model\\urlfeatures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A183748-EA46-4704-BAE9-C8361D2F1C08}|XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.model\\urlrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A183748-EA46-4704-BAE9-C8361D2F1C08}|XZL4RV_PhishingDetector.Model\\XZL4RV_PhishingDetector.Model.csproj|solutionrelative:xzl4rv_phishingdetector.model\\urlrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\viewmodels\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\viewmodels\\detailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\detectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\detectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|c:\\users\\tthba\\desktop\\phishingdetector_f\u00E9l\u00E9ves\\xzl4rv_phishingdetector\\xzl4rv_phishingdetector.view\\detectwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD9B512-B0A6-4065-8923-F0513D35A0A9}|XZL4RV_PhishingDetector.View\\XZL4RV_PhishingDetector.View.csproj|solutionrelative:xzl4rv_phishingdetector.view\\detectwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BAL\u00C1ZS\\OneDrive\\Asztali g\u00E9p\\phising_flagged_export_01.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 429,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\RelayCommand.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:56:49.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\AssemblyInfo.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:56:45.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetectWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\DetectWindow.xaml.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\DetectWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\DetectWindow.xaml.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\DetectWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:46:47.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DetectWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\DetectWindow.xaml",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\DetectWindow.xaml",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\DetectWindow.xaml",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\DetectWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-02T17:46:44.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "phising_flagged_export_01.json",
+              "DocumentMoniker": "C:\\Users\\BAL\u00C1ZS\\OneDrive\\Asztali g\u00E9p\\phising_flagged_export_01.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\BAL\u00C1ZS\\OneDrive\\Asztali g\u00E9p\\phising_flagged_export_01.json",
+              "ToolTip": "C:\\Users\\BAL\u00C1ZS\\OneDrive\\Asztali g\u00E9p\\phising_flagged_export_01.json",
+              "RelativeToolTip": "..\\..\\..\\..\\BAL\u00C1ZS\\OneDrive\\Asztali g\u00E9p\\phising_flagged_export_01.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T10:47:00.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\ViewModels\\DetailViewModel.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\ViewModels\\DetailViewModel.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\ViewModels\\DetailViewModel.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\ViewModels\\DetailViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:31:57.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\MainWindow.xaml",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T10:31:29.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UrlRecord.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\UrlRecord.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.Model\\UrlRecord.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\UrlRecord.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.Model\\UrlRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:16:32.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.View\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.View\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.View\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:42:47.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CsvService.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\CsvService.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.Logic\\Classes\\CsvService.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\CsvService.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.Logic\\Classes\\CsvService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:40:05.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RuleEngine.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\RuleEngine.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.Logic\\Classes\\RuleEngine.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\RuleEngine.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.Logic\\Classes\\RuleEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:38:43.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UrlFeatures.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\UrlFeatures.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.Model\\UrlFeatures.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Model\\UrlFeatures.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.Model\\UrlFeatures.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:37:50.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FeatureExtractor.cs",
+              "DocumentMoniker": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\FeatureExtractor.cs",
+              "RelativeDocumentMoniker": "XZL4RV_PhishingDetector.Logic\\Classes\\FeatureExtractor.cs",
+              "ToolTip": "C:\\Users\\tthba\\Desktop\\PhishingDetector_F\u00E9l\u00E9ves\\XZL4RV_PhishingDetector\\XZL4RV_PhishingDetector.Logic\\Classes\\FeatureExtractor.cs",
+              "RelativeToolTip": "XZL4RV_PhishingDetector.Logic\\Classes\\FeatureExtractor.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwG8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:29:08.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
